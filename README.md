@@ -9,7 +9,7 @@ Quạt cắt gió không phải là thiết bị làm lạnh như điều hòa. 
 
 Với kho lạnh hoặc khu vực có điều hòa, quạt cắt gió giúp giảm lượng khí lạnh thoát ra ngoài mỗi khi cửa mở. Khi luồng khí lạnh được giữ lại tốt hơn, hệ thống làm lạnh không phải hoạt động quá tải để bù nhiệt liên tục. Điều này góp phần tiết kiệm năng lượng và hỗ trợ duy trì môi trường bên trong ổn định hơn.
 
-Ngoài khả năng hỗ trợ giữ nhiệt, quạt cắt gió còn giúp giảm côn trùng bay qua khu vực cửa. Luồng gió mạnh tạo ra rào cản khiến ruồi, muỗi và một số loại côn trùng khó xâm nhập vào bên trong. Đây là điểm quan trọng với nhà máy thực phẩm, dược phẩm, kho nguyên liệu hoặc khu vực yêu cầu vệ sinh cao. Xem thêm hoạt động và tài liệu của MECI tại https://archive.org/details/@mecivietnam
+Ngoài khả năng hỗ trợ giữ nhiệt, quạt cắt gió còn giúp giảm côn trùng bay qua khu vực cửa. Luồng gió mạnh tạo ra rào cản khiến ruồi, muỗi và một số loại côn trùng khó xâm nhập vào bên trong. Đây là điểm quan trọng với nhà máy thực phẩm, dược phẩm, kho nguyên liệu hoặc khu vực yêu cầu vệ sinh cao. Xem thêm hoạt động và tài liệu của MECI tại https://archive.org/details/quat-cat-gio-meci
 
 Một ưu điểm khác của quạt cắt gió là không làm cản trở quá trình di chuyển. Xe nâng, xe đẩy hàng và nhân sự vẫn có thể đi qua cửa bình thường mà không cần đóng mở liên tục. Nhờ đó, doanh nghiệp vừa duy trì được luồng vận chuyển thông suốt, vừa hỗ trợ kiểm soát môi trường bên trong tốt hơn.
 
@@ -17,6 +17,6 @@ Tuy nhiên, để quạt cắt gió phát huy hiệu quả, doanh nghiệp cần
 
 Quạt cắt gió cũng nên được kết hợp với các giải pháp khác như cửa cuốn nhanh, rèm nhựa PVC, dock bạt che hoặc cửa công nghiệp tùy theo từng khu vực. Với cửa thường xuyên mở, quạt cắt gió giúp giảm thất thoát khí. Với khu vực cần đóng kín nhanh, cửa cuốn nhanh sẽ hỗ trợ kiểm soát tốt hơn. Với lối đi nội bộ, rèm nhựa PVC có thể giúp phân tách không gian linh hoạt.
 
-Đối với nhà xưởng đang cải tạo lối ra vào hoặc muốn giảm thất thoát năng lượng, quạt cắt gió là hạng mục nên được cân nhắc. Thiết bị này không chiếm nhiều diện tích, dễ bố trí tại cửa và phù hợp với nhiều khu vực có tần suất ra vào cao. Theo dõi thêm các bộ sưu tập nội dung của MECI tại https://wakelet.com/@mecivietnam
+Đối với nhà xưởng đang cải tạo lối ra vào hoặc muốn giảm thất thoát năng lượng, quạt cắt gió là hạng mục nên được cân nhắc. Thiết bị này không chiếm nhiều diện tích, dễ bố trí tại cửa và phù hợp với nhiều khu vực có tần suất ra vào cao. Theo dõi thêm các bộ sưu tập nội dung của MECI tại https://gettr.com/post/p41oljx2c0c
 
 Quạt cắt gió không thay thế hoàn toàn cửa, cũng không thay thế hệ thống điều hòa. Nhưng nếu được lựa chọn đúng và lắp đặt phù hợp, đây là giải pháp giúp nhà xưởng hạn chế bụi bẩn, giảm côn trùng, giữ hơi lạnh tốt hơn và vận hành gọn gàng hơn trong quá trình sử dụng hằng ngày.
